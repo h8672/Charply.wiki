@@ -1,3 +1,3 @@
 Welcome to the Charply wiki!
 
-[Mockup](umm)
+[Mockup](https://github.com/h8672/Charply/wiki/Mockup)
