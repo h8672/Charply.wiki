@@ -1,5 +1,17 @@
 # Little mockup of game
 
+## Contains
+
+ - Client
+ - Gamemenu
+ - Gamemenu | New game
+ - Gamemenu | Continue old game
+ - Gamemenu | Options
+ - Gamemenu | About
+ - Game loading screen
+ - Game
+ - Inside gamemenu
+
 ![client](https://github.com/h8672/Charply/blob/master/Mockup/client.jpg)
 
 ***
@@ -24,11 +36,11 @@
 
 ***
 
-![thePeli](https://github.com/h8672/Charply/blob/master/Mockup/thePeli.jpg)
+![latausPeli](https://github.com/h8672/Charply/blob/master/Mockup/latausPeli.jpg)
 
 ***
 
-![latausPeli](https://github.com/h8672/Charply/blob/master/Mockup/latausPeli.jpg)
+![thePeli](https://github.com/h8672/Charply/blob/master/Mockup/thePeli.jpg)
 
 ***
 
