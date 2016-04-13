@@ -10,7 +10,6 @@ Requires keyboard and mouse.
 ###Program properties
 
 - Great client form
-- 
 
 ##Screen captures
 
