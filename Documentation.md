@@ -31,7 +31,7 @@ Requires keyboard and mouse.
 
 ##Used outside technologies
 
-Used a function from msdn forums where I find a name inside parent, which is probadly quite heavy. It worked really well still.
+Used a function from msdn forums where I find a name inside parent, which is probadly quite heavy. It worked really well still. [Here forum link.](https://social.msdn.microsoft.com/Forums/vstudio/en-US/377ea356-3c20-4429-9536-da4ce930e48f/how-to-access-a-grids-child-element-by-name-programatically?forum=wpf)
 
 ##Known glitches and bugs
 
