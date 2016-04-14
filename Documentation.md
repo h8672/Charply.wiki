@@ -3,6 +3,9 @@
 ##Installing
 
 Can be installed on Windows 7 or newer.
+
+Requires Microsoft .NET Framework 4.5.2 (x86 and x64)
+
 Requires keyboard and mouse.
 
 ##Information about program
