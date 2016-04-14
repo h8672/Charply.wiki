@@ -13,18 +13,6 @@ Requires keyboard and mouse.
 
 ##Screen captures
 
-`test
-a lot
-rows
-a
-a
-a
-a
-a
-a
-a
-a
-a`
 ![class tree](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/Classit.JPG)
 ![first screen](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/Mainwindow.JPG)
 ![client](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/client.JPG)
