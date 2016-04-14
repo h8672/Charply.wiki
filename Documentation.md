@@ -74,14 +74,6 @@ Hell no! ;D It needs total rework to OpenGL so I can play it in linux. When I ha
 ##Self-evaluation
 
 I think I deserve 2 out of 5.
-I used WPF alot in various ways, way too much. I dont have any database xml or mysql uses or even save game functions which would be really easy to add...
+I used WPF alot in various ways, way too much. I dont have any database xml or mysql uses or even save game functions.
 
-#Thanks
-
-##For reading this
-
-##It's 0:22 so Good night
-
-##And good bye Charply!
-
-##You won't be missed!
+#Thanks for reading this
