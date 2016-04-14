@@ -69,7 +69,7 @@ Over all 69 hours
 
 ###Am I going to continue this project?
 
-Hell no! ;D It needs total rework to OpenGL so I can play it in linux. When I have time.
+Maybe I can rework first windows to other projects...? Or make XNA based game so I can reuse these windows for different options and settings.
 
 ##Self-evaluation
 
