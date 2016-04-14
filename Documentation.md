@@ -46,8 +46,10 @@ Used a function from msdn forums where I find a name inside parent, which is pro
 - Solution windows 20 hours
 - Solution Classes 20 hours
 - Solution Game window 16 hours
+- UML classes, 5 hours
+  - not really well but helped a bit picture what I wanted.
 
-Over all 64 hours
+Over all 69 hours
 
 ##Analyze
 
