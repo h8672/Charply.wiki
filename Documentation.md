@@ -13,6 +13,22 @@ Requires keyboard and mouse.
 
 ##Screen captures
 
+![class tree](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/Classit.JPG)
+![first screen](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/Mainwindow.JPG)
+![client](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/client.JPG)
+![mainscreen](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/mainscreen.JPG)
+![Options](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/options.JPG)
+![about](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/about.JPG)
+![loadgame](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/loadgame.JPG)
+![new game](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/newgame.JPG)
+![loading screen and team player settings](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/newgame%20and%20loadingscreen.JPG)
+![gamewindow](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/gamewindow.JPG)
+![zoomed gamewindow](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/zoomedgaewindow.JPG)
+![game menu](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/gamewindow%20and%20gamemenu.JPG)
+![game save](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/gamesave.JPG)
+![gameload](https://github.com/h8672/Charply/blob/master/Mockup/screencaptures/gameload.JPG)
+
+
 ##Used outside technologies
 
 Used a function from msdn forums where I find a name inside parent, which is probadly quite heavy. It worked really well still.
